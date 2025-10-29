@@ -1,5 +1,4 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { TanStackRouterDevtools } from '@tanstack/react-router-devtools'
 import logo from '../logo.svg'
 import '../App.css'
 
@@ -9,7 +8,6 @@ export const Route = createFileRoute('/')({
 
 function App() {
   return (
-    <>
     <div className="App">
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
@@ -34,7 +32,5 @@ function App() {
         </a>
       </header>
     </div>
-      <TanStackRouterDevtools initialIsOpen={false} />
-  </>
   )
 }

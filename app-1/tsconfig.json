@@ -1,5 +1,5 @@
 {
-  "include": ["**/*.ts", "**/*.tsx"],, "../../../../../.emacs.d/backups/!Users!xavierbrinon!Documents!Projects!TanStack!TS_Router!app-1!src!routeTree.gen.ts~"
+  "include": ["**/*.ts", "**/*.tsx"],
   "compilerOptions": {
     "target": "ES2022",
     "jsx": "react-jsx",

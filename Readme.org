@@ -76,7 +76,4 @@ and then
   npm run dev
 #+end_src
 ** Dev tools
-Installed separately
-#+begin_src shell
-  npm install @tanstack/react-router-devtools
-#+end_src
+Installed separately, but it seems that the default dev insteall adds it anyway.
